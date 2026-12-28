@@ -1,0 +1,52 @@
+# 本地配置和凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Rust 和前端
+target/
+node_modules/
+dist/
+.vite/
+coverage/
+
+# 本地数据与训练产物
+/data/
+/datasets/
+/uploads/
+/outputs/
+/runs/
+/algorithm/data/
+/algorithm/datasets/
+/algorithm/runs/
+/algorithm/outputs/
+/backend/uploads/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.npz
+*.npy
